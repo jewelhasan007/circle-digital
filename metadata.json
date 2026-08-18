@@ -1,0 +1,6 @@
+{
+  "name": "Cirkle Digital",
+  "description": "Digital telecom & lifestyle portal featuring instant mobile recharge, super deals, pack builder, eSIM & SIM services, care locator, and lifestyle entertainment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
